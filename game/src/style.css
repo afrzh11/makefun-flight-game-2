@@ -1,0 +1,30 @@
+/* Senja di Atas Kawah — panggung senja, kanvas di tengah layar. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: radial-gradient(120% 90% at 50% 0%, #3a1c4e 0%, #1c1030 55%, #0d0819 100%);
+  color: #ffe9d2;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#wrap { width: min(1280px, 100vw); padding: 10px 10px 4px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 2px rgba(255, 170, 90, .35);
+  background: #2a1545;
+  cursor: crosshair;
+}
+#hint {
+  margin: 8px 2px 6px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: .02em;
+  color: #f3c9a0;
+}
